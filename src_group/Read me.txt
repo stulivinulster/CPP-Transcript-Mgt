@@ -1,0 +1,3 @@
+Hello, I am Tsung-Huan the coordinator of the group project. The programme was run in the environment, Visul Studio Code by using the compiler g++ as was shown in the demonstration video. 
+
+Warning: When running the whole programme, the files,  StatsCalculator.cpp, student-entry.cpp, can not be compiled together with the other files due to the repetition of the main method. 
